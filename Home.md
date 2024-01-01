@@ -7,7 +7,7 @@
 
 ## API Docs
 
-
+[API DOCS](https://github.com/goonkiloz/bnb-pro-full-build/wiki/Api-Docs)
 
 ## Schema
 
