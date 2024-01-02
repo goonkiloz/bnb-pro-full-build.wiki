@@ -1,9 +1,13 @@
 # Welcome to the BnB Pro wiki!
 
 ##  Features
-  * Spot (Full CRUD functions)
-  * Review (Full CRUD functions)
+  * Spot (Full Create, Read, Update, Delete functions)
+  * Review ( Create, Read, Update(API only), Delete functions)
   * Image upload using AWS S3 and Multer
+
+## Features in Works
+  * Search Bar functionality
+  * Booking Implementation  
 
 ## API Docs
 
