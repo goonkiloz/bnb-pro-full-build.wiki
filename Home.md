@@ -8,6 +8,7 @@
 ## Features in Works
   * Search Bar functionality
   * Booking Implementation  
+  * Review Image upload using AWS S3/Multer
 
 ## API Docs
 
